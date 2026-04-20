@@ -7,6 +7,7 @@ use Illuminate\Http\Request;
 
 class NotesController extends Controller
 {
+    //eliz
     public function index()
     {
         $notes = Note::orderBy('updated_at', 'desc')->get();
